@@ -1,0 +1,14 @@
+.lees-meer {
+    margin: 10px;
+    background-color: white;
+    cursor: pointer;
+   
+        &.lees-meer-actief {
+            color: blue;
+        }
+}
+
+.video-grid {
+    height: 570px;
+    overflow: clip;
+}
