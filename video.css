@@ -126,6 +126,12 @@ li a {
             -webkit-text-stroke: 0.5px; color: var(--primary-color);
         };
 }
+.pagina-titel {
+    display: flex;
+    margin-left: 15px;
+    
+
+}
     background-color: white;
     cursor: pointer;
    
