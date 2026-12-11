@@ -64,6 +64,15 @@ header {
 }
 
 .lees-meer {
+.search-button {
+    flex-shrink: 0;
+    color: white;
+    border: none;
+    background: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
     margin: 10px;
     background-color: white;
     cursor: pointer;
