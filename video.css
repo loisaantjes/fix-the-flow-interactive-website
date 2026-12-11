@@ -19,7 +19,7 @@ header {
     top: 0%;
     box-sizing: border-box;
 
-        .header.logo {
+        img {
             display: flex;
             max-height: 35px;
             width: auto;
