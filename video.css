@@ -153,6 +153,16 @@ li a {
             @media (min-width: 648px) {
                 }
 }
+.hoofdtekst {
+    background-color: white; 
+    padding-top: 10px;
+    padding-bottom: 15px;
+
+        @media (min-width: 648px) {
+        margin-left: 40px;
+        margin-right: 40px; 
+    }
+}
     background-color: white;
     cursor: pointer;
    
