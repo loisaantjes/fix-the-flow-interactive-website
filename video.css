@@ -324,4 +324,8 @@ form {
 .privacy {
     margin-top: 20px;
 }
+.privacy-groep {
+    border: none;
+    padding: 0;
+    margin: 0;
 }
