@@ -120,6 +120,12 @@ li a {
         &:hover {
         -webkit-text-stroke: 0.5px; color: var(--primary-color);
         }
+.header-over-hvana {
+    color: var(--primary-color);
+        &:hover {
+            -webkit-text-stroke: 0.5px; color: var(--primary-color);
+        };
+}
     background-color: white;
     cursor: pointer;
    
