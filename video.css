@@ -17,6 +17,11 @@ header {
             margin-left: 15px;
             flex-shrink: 0;
         }
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
 .lees-meer {
     margin: 10px;
     background-color: white;
