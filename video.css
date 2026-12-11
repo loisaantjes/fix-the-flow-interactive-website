@@ -29,9 +29,28 @@ header {
         }
 }
 
+.search {
+    color: black;
+    font-family: var(--primary-font);
+    font-size: var(--font-size-smallest);
+    box-sizing: border-box;
+    font-weight: bold;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    flex: 1;
+    max-width: 12.5rem;
+    min-width: 0;
+    width: 12.5rem;
+    border: 1px solid #ccc;
+    border-radius: 0.9375rem;
+    padding: 0 0.625rem;
+    background-color: transparent;
+    
+        @media (min-width: 800px) {
+            align-items: flex-start;
+            }
+}
 }
 
 .lees-meer {
