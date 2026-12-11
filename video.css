@@ -301,6 +301,21 @@ form {
     flex-direction: column;
     justify-content: center;
 }
+.aanmelden-nieuwsbrief {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    margin: 20px 60px;
+    padding: 5px;
+
+        label {
+            color: white;
+            margin: 5px;
+        }
+
+        legend {
+            display: none;
+        }
 }
 
 .video-grid {
