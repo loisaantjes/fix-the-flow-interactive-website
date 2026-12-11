@@ -111,6 +111,15 @@ header {
             align-items: center;
             }
 }
+li a {
+    color: white;
+    font-family: var(--primary-font);
+    margin: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+        &:hover {
+        -webkit-text-stroke: 0.5px; color: var(--primary-color);
+        }
     background-color: white;
     cursor: pointer;
    
