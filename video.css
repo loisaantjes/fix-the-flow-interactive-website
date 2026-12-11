@@ -132,6 +132,27 @@ li a {
     
 
 }
+.uitgelichte-video {
+    line-height: 0;
+    border: 2px solid transparent; 
+    transition: border-color 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    margin-top: 5px;
+    margin-bottom: -30px;
+    max-width: 1080px;
+    top: 0%;
+    width: 500px;
+    height: 280px;
+
+        &:hover {
+            border-color: white;
+        }
+            @media (min-width: 648px) {
+                }
+}
     background-color: white;
     cursor: pointer;
    
