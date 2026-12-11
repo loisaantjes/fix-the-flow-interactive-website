@@ -9,6 +9,14 @@ header {
     top: 0%;
     box-sizing: border-box;
 
+        .header.logo {
+            display: flex;
+            max-height: 35px;
+            width: auto;
+            margin: 10px;
+            margin-left: 15px;
+            flex-shrink: 0;
+        }
 .lees-meer {
     margin: 10px;
     background-color: white;
