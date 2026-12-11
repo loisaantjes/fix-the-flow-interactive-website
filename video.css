@@ -90,6 +90,9 @@ header {
             display: none;
             }
 }
+/*zodat apple-gebruikers geen pijltje zien door gebruik van ''summary'' */
+.nav-menu summary::-webkit-details-marker {
+    display: none;
     background-color: white;
     cursor: pointer;
    
