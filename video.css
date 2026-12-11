@@ -222,6 +222,16 @@ li a {
         border-color: var(--primary-color);
     }
 }
+.video-caption {  
+    margin-block-start: 5px;
+        a {
+        color: black;
+        text-decoration: none;
+        margin-left: 6px;
+
+            &:hover {
+                text-decoration: underline; color: var(--primary-color);
+            }
     cursor: pointer;
    
         &.lees-meer-actief {
