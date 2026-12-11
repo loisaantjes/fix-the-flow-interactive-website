@@ -232,11 +232,29 @@ li a {
             &:hover {
                 text-decoration: underline; color: var(--primary-color);
             }
+.toon-meer {
+    display: flex;
+    margin: 20px;
+    align-items: center;
+    justify-content: center;
+    grid-column-start: 1;
+    grid-column-end: -1;
+    background-color: var(--button-primary-color);
+    color: white;
+    border: none;
+    padding: 0.9375rem 1.5625rem;
+    font-weight: bold;
     cursor: pointer;
    
         &.lees-meer-actief {
             color: blue;
+    transition:  0.3s ease;
+    padding: 20px;
+
+        &:hover {
+            background-color: var(--primary-color);
         }
+    }
 }
 
 .video-grid {
