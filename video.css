@@ -163,6 +163,19 @@ li a {
         margin-right: 40px; 
     }
 }
+.artikel-titel {
+    align-items: center;
+    top: 0;
+    padding: 0.3px 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.artikel-tekst {
+    color: black;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
     background-color: white;
     cursor: pointer;
    
