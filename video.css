@@ -51,6 +51,16 @@ header {
             align-items: flex-start;
             }
 }
+.search-input {
+    min-width: 0;
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 0.75rem 0.25rem;
+    font-family: inherit;
+    font-size: inherit;
+    background-color: transparent;
+    color: white;
 }
 
 .lees-meer {
