@@ -8,10 +8,14 @@ body {
     background-color: var(--primary-color)
 }
 
+/* HEADER-STYLING
+Hieronder vind je de styling van de header.
+Onder anderen: header, img, ul li a, h1.
+Classes: .header-top, .header-logo, .nav-menu, .pagina-titel*/
 header {
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
     position: sticky;
     background-color: rgba(0, 0, 0, 0.8);
     width: 100%;
@@ -37,7 +41,6 @@ header {
     font-weight: bold;
     display: flex;
     align-items: center;
-    justify-content: space-between;
     flex: 1;
     max-width: 12.5rem;
     min-width: 0;
@@ -51,6 +54,7 @@ header {
             align-items: flex-start;
             }
 }
+
 .search-input {
     min-width: 0;
     flex: 1;
@@ -63,7 +67,6 @@ header {
     color: white;
 }
 
-.lees-meer {
 .search-button {
     flex-shrink: 0;
     color: white;
@@ -73,6 +76,7 @@ header {
     display: flex;
     align-items: center;
 }
+
 .nav-menu {
     flex-shrink: 0;
 }
@@ -90,9 +94,12 @@ header {
             display: none;
             }
 }
+
 /*zodat apple-gebruikers geen pijltje zien door gebruik van ''summary'' */
 .nav-menu summary::-webkit-details-marker {
     display: none;
+}
+
 .nav-menu ul {
     position: absolute;
     top: 100%;
@@ -111,6 +118,7 @@ header {
             align-items: center;
             }
 }
+
 li a {
     color: white;
     font-family: var(--primary-font);
@@ -120,18 +128,35 @@ li a {
         &:hover {
         -webkit-text-stroke: 0.5px; color: var(--primary-color);
         }
+
+            
+}
+
 .header-over-hvana {
     color: var(--primary-color);
         &:hover {
             -webkit-text-stroke: 0.5px; color: var(--primary-color);
         };
 }
+
+
+nav {
+    display: flex;
+
+}
+
+/* MAIN-STYLING
+Hieronder vind je de styling van de main.
+Onder anderen: article.videobox, iframe.uitgelichte video, h2.artikel-titel, p, artikel.multi-video-box, h3, iframe.kleine-video, p.video-caption.
+Classes: .video-wrapper,  .video-grid, .video-item-link, .tumbnail-wrapper*/
+
 .pagina-titel {
     display: flex;
     margin-left: 15px;
     
 
 }
+
 .uitgelichte-video {
     line-height: 0;
     border: 2px solid transparent; 
@@ -147,12 +172,16 @@ li a {
     width: 500px;
     height: 280px;
 
+        
         &:hover {
             border-color: white;
         }
+            
             @media (min-width: 648px) {
+                    
                 }
 }
+
 .hoofdtekst {
     background-color: white; 
     padding-top: 10px;
@@ -163,6 +192,7 @@ li a {
         margin-right: 40px; 
     }
 }
+
 .artikel-titel {
     align-items: center;
     top: 0;
@@ -170,12 +200,14 @@ li a {
     margin-left: 20px;
     margin-right: 20px;
 }
+
 .artikel-tekst {
     color: black;
     margin-left: 20px;
     margin-right: 20px;
     margin-bottom: 20px;
 }
+
 .meer-videos {
     color: white;
     margin-left: 20px;
@@ -187,6 +219,8 @@ li a {
             padding-top: 20px;
         }
     } 
+
+
 .multi-video-box {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -206,6 +240,7 @@ li a {
             padding: 0 40px;
         }
 }
+
 .kleine-video {
     display: block;
     width: 302px;
@@ -222,6 +257,7 @@ li a {
         border-color: var(--primary-color);
     }
 }
+
 .video-caption {  
     margin-block-start: 5px;
         a {
@@ -232,6 +268,9 @@ li a {
             &:hover {
                 text-decoration: underline; color: var(--primary-color);
             }
+}
+}
+
 .toon-meer {
     display: flex;
     margin: 20px;
@@ -245,9 +284,6 @@ li a {
     padding: 0.9375rem 1.5625rem;
     font-weight: bold;
     cursor: pointer;
-   
-        &.lees-meer-actief {
-            color: blue;
     transition:  0.3s ease;
     padding: 20px;
 
@@ -255,6 +291,11 @@ li a {
             background-color: var(--primary-color);
         }
     }
+
+/* BETWEEN-STYLING
+Hieronder vind je de styling van het stuk tussen de main en de footer.
+Onder anderen: .
+Classes: .logo-balk*/
 .logo-balk { 
     display: flex;
     width: 100%;
@@ -288,6 +329,7 @@ li a {
         }
         }
 }
+
 .niks-missen {  
     text-align: center;
     margin: 0;
@@ -296,11 +338,13 @@ li a {
             color: white;
         }
 }
+
 form {
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
+
 .aanmelden-nieuwsbrief {
     display: flex;
     flex-direction: column;
@@ -318,17 +362,17 @@ form {
         }
 }
 
-.video-grid {
-    height: 570px;
-    overflow: clip;
 .privacy {
     margin-top: 20px;
 }
+
+
 .privacy-groep {
     border: none;
     padding: 0;
     margin: 0;
 }
+
 .send-form {
     margin-top: 20px;
     max-width: 80%;
@@ -346,6 +390,12 @@ form {
             background-color: var(--button-hover-color);
         }
     }
+
+/* FOOTER-STYLING
+Hieronder vind je de styling van de footer.
+Onder anderen: h4.
+Classes: .aanmelden-nieuwsbrief, #Voornaam, #Achternaam, #Email-adres, .send-form, .over-hvana, .logo-footer, .logo-footer img, .dropdown-footer, over-opties, .info@hvana.nl, .footer-icons*/
+
 footer {
     background-color: black;
     display: flex;
@@ -353,7 +403,9 @@ footer {
     align-items: center;
     justify-content: center;
     width: 100%;
+    
 }   
+
 .over-hvana {
     display: flex;
     flex-direction: column;
@@ -374,10 +426,14 @@ footer {
             margin-top: 25px;
             margin-bottom: 25px;
         }
+        
+
         h3 {
             color: white;
             text-align: center;
         }
+}
+
 h4 a {
     color: white;
     text-decoration: none;
@@ -389,6 +445,8 @@ h4 a {
             text-decoration: underline;
             text-decoration-color: var(--primary-color);
         }
+}
+
 .footer-links {
     display: flex;
     flex-direction: row; 
@@ -403,6 +461,7 @@ h4 a {
             font-size: 16px;
         }
 }
+
 .footer-icons {
     display: flex;
     flex-direction: row;
@@ -413,6 +472,7 @@ h4 a {
         height: 50px;
     }
 }
+
 .info-onder {
     display: flex;
     flex-direction: column;
