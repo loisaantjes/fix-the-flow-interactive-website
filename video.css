@@ -389,3 +389,17 @@ h4 a {
             text-decoration: underline;
             text-decoration-color: var(--primary-color);
         }
+.footer-links {
+    display: flex;
+    flex-direction: row; 
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    margin: 0 5px;
+
+        a {
+            color: white;
+            font-size: 16px;
+        }
+}
