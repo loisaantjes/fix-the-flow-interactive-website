@@ -167,9 +167,9 @@ Classes: .video-wrapper,  .video-grid, .video-item-link, .tumbnail-wrapper*/
     margin-top: 5px;
     margin-bottom: -30px;
     max-width: 1080px;
+    max-height: auto;
+    box-sizing: border-box;
     top: 0%;
-    width: 500px;
-    height: 280px;
 
     iframe {
         width: 100%;
