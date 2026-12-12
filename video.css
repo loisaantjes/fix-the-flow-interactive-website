@@ -141,7 +141,6 @@ li a {
 
 nav {
     display: flex;
-
 }
 
 /* MAIN-STYLING
@@ -152,8 +151,6 @@ Classes: .video-wrapper,  .video-grid, .video-item-link, .tumbnail-wrapper*/
 .pagina-titel {
     display: flex;
     margin-left: 15px;
-    
-
 }
 
 .uitgelichte-video {
@@ -398,6 +395,7 @@ form {
     &:hover {
         background-color: var(--button-hover-color);
     }
+}
 
 /* FOOTER-STYLING
 Hieronder vind je de styling van de footer.

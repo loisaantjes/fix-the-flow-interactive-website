@@ -27,6 +27,7 @@ if (videos[1]) {
     }
 
 });
+
 //Stap 1: Query de input waar je iets mee wil doen.
 var voornaam = document.querySelector("#voornaam");
 
@@ -37,3 +38,5 @@ voornaam.addEventListener('invalid', function() {
     voornaam.setCustomValidity("Niets vergeten? Een naam zou handig zijn:)");
 
 });
+
+
