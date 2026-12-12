@@ -239,6 +239,9 @@ Classes: .video-wrapper,  .video-grid, .video-item-link, .tumbnail-wrapper*/
             margin: 0 20px;
             padding: 0 40px;
         }
+.verbergen {
+    display: none;
+    transition-duration: 1s;
 }
 
 .kleine-video {
