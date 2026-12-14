@@ -270,9 +270,11 @@ Classes: .video-wrapper,  .video-grid, .video-item-link, .tumbnail-wrapper*/
     color: black;
     text-decoration: none;
     margin-left: 6px;
+    text-decoration: underline;
+    text-decoration-color: var(--primary-color);
 
     &:hover {
-        text-decoration: underline; color: var(--primary-color);
+        color: var(--primary-color);
     }
     }
 }
