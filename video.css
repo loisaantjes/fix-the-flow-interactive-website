@@ -101,6 +101,11 @@ header {
     display: none;
 }
 
+.nav-menu{
+    @media (min-width: 800px){
+    margin-left: auto;
+    }
+}
 .nav-menu ul {
     position: absolute;
     top: 100%;
@@ -121,6 +126,8 @@ header {
 
     @media (min-width: 800px){
         position: unset;
+        background-color: transparent;
+        
     }
 }
 
