@@ -33,6 +33,7 @@ header {
         margin-left: 15px;
         flex-shrink: 0;
     }
+
     @media (min-width: 800px){
         justify-content: flex-start;
     }
@@ -53,7 +54,6 @@ header {
     border-radius: 0.9375rem;
     padding: 0 0.625rem;
     background-color: transparent;
-    
 }
 
 .search-input {
@@ -69,6 +69,7 @@ header {
 }
 
 .search-button {
+    
     color: white;
     border: none;
     background: none;
@@ -117,6 +118,7 @@ header {
         display: flex;
         align-items: center;
         }
+
     @media (min-width: 800px){
         position: unset;
     }
