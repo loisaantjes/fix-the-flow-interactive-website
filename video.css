@@ -139,8 +139,12 @@ li a {
     transition: 0.3s;
 
     &:hover {
-    -webkit-text-stroke: 0.5px; color: var(--primary-color);
-    }         
+        text-decoration: underline;
+    }  
+    
+    @media (min-width: 800px){
+        color: white;
+    }
 }
 
 .header-over-hvana {
