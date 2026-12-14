@@ -462,6 +462,7 @@ h4 a {
     justify-content: center;
     align-items: center;
     margin: 0 5px;
+    gap: 10px;
 
     a {
         color: white;
