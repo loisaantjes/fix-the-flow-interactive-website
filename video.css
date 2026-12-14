@@ -148,10 +148,14 @@ li a {
 }
 
 .header-over-hvana {
-    color: var(--primary-color);
+    color: white;
 
     &:hover {
-        -webkit-text-stroke: 0.5px; color: var(--primary-color);
+
+    }
+
+    @media (min-width: 800px){
+        color: white;
     }
 }
 
