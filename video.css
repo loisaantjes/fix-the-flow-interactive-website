@@ -408,7 +408,6 @@ form {
     margin-top: 20px;
     max-width: 80%;
     align-self: center;
-    justify-content: center;
     background-color: white;
     color: var(--primary-color);
     border: none;
@@ -455,8 +454,7 @@ footer {
         width: 180px;
         height: auto;
         flex-shrink: 0; 
-        margin-top: 25px;
-        margin-bottom: 25px;
+        margin-block: 25px;
     }
     
 
